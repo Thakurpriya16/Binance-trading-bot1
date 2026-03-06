@@ -1,0 +1,10 @@
+2026-03-06 20:00:01 | DEBUG    | trading_bot.client | Request  POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1741291201000, 'signature': 'abc123...'}
+2026-03-06 20:00:01 | INFO     | trading_bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stopPrice=None
+2026-03-06 20:00:02 | DEBUG    | trading_bot.client | Response 200 {"orderId":3256789,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-abc","price":"0","avgPrice":"83412.50","origQty":"0.001","executedQty":"0.001","cumQty":"0.001","cumQuote":"83.41250","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"side":"BUY"}
+2026-03-06 20:00:02 | INFO     | trading_bot.client | Order placed successfully | orderId=3256789 status=FILLED
+2026-03-06 20:05:14 | DEBUG    | trading_bot.client | Request  POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 100000, 'timeInForce': 'GTC', 'timestamp': 1741291514000, 'signature': 'def456...'}
+2026-03-06 20:05:14 | INFO     | trading_bot.orders | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.001 price=100000 stopPrice=None
+2026-03-06 20:05:15 | DEBUG    | trading_bot.client | Response 200 {"orderId":3256790,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"y-def","price":"100000","avgPrice":"0","origQty":"0.001","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"side":"SELL"}
+2026-03-06 20:05:15 | INFO     | trading_bot.client | Order placed successfully | orderId=3256790 status=NEW
+2026-03-06 15:49:45 | WARNING  | trading_bot.client | API key / secret not set. Export BINANCE_API_KEY and BINANCE_API_SECRET environment variables.
+2026-03-06 15:49:45 | ERROR    | trading_bot.cli | Validation error: Price is required for LIMIT orders.
